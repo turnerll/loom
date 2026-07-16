@@ -48,7 +48,7 @@ pdf = [
     "pypdf>=4.0.0",
 ]
 mcp = [
-    "mcp>=1.0.0",
+    "mcp>=1.27.2",
 ]
 treesitter = [
     "tree-sitter-language-pack>=0.3",
